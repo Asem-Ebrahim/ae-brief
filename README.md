@@ -1,10 +1,10 @@
 # AE Brief
 
-Understand any code project in seconds. AE Brief reads a project folder and tells you how to run it, what is missing and where everything is. One Python file, no packages to install.
+For when you open a project and have no idea where to start. Point AE Brief at the folder and it tells you how to run it, what's missing and where everything is. It's one Python file and you don't install any packages.
 
 ## Why
 
-In [Atlassian's 2025 survey](https://www.atlassian.com/blog/developer/developer-experience-report-2025), developers named finding information as their top time-waster. AE Brief puts the answers in one place.
+Developers in [Atlassian's 2025 survey](https://www.atlassian.com/blog/developer/developer-experience-report-2025) said finding information wastes more of their time than anything else. I wanted those answers in one place.
 
 ## Use it
 
@@ -37,11 +37,11 @@ It finds functions and classes in JavaScript, TypeScript, Python, Go, Rust, PHP,
 
 ## Privacy
 
-AE Brief runs on your machine and makes no network requests. It reads the names in `.env` files and drops the values. The page from `--open` includes file paths and names from your code, so check it before you share it.
+It runs on your machine and makes no network requests. From `.env` files it keeps the names and drops the values. The page from `--open` has file paths and names from your code in it, so have a look before you share it.
 
 ## Limits
 
-It matches patterns in the text and does not run the code. Routes that are built while the program runs will not appear.
+It looks for patterns in the text and never runs the code. If your routes get built while the program runs, it won't see them.
 
 ## Run the tests
 
